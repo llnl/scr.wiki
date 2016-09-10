@@ -1,1 +1,1 @@
-Welcome to the Scalable Checkpoint/Restart (SCR) wiki! For more information, visit our home page https://computation-rnd.llnl.gov/scr/.
+Welcome to the Scalable Checkpoint/Restart (SCR) wiki! For more information, visit our home page http://computation.llnl.gov/projects/scalable-checkpoint-restart-for-mpi.
